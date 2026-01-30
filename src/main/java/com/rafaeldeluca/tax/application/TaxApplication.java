@@ -13,14 +13,18 @@ import org.springframework.context.annotation.ComponentScan;
 @SpringBootApplication
 public class TaxApplication implements CommandLineRunner {
 
+	@Autowired
 	private SalaryService salaryService;
 
+	@Autowired
 	private BrazilianSalaryService brazilianSalaryService;
 
+	/*
 	public TaxApplication(SalaryService salaryService, BrazilianSalaryService brazilianSalaryService) {
 		this.salaryService = salaryService;
 		this.brazilianSalaryService = brazilianSalaryService;
 	}
+	*/
 
 	public static void main(String[] args) {
 
